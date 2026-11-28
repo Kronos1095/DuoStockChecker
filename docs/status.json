@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:26:52.811315+00:00",
+  "updated": "2026-11-28T21:11:43.722112+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -11,7 +11,7 @@
     {
       "id": "R755",
       "name": "American Dream",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R755",
       "state": "NJ"
     },
@@ -39,7 +39,7 @@
     {
       "id": "R715",
       "name": "Downtown Brooklyn",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R715",
       "state": "NY"
     },
@@ -53,7 +53,7 @@
     {
       "id": "R095",
       "name": "Fifth Avenue",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R095",
       "state": "NY"
     },
@@ -74,28 +74,28 @@
     {
       "id": "R415",
       "name": "Grand Central",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R415",
       "state": "NY"
     },
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R327",
       "state": "NY"
     },
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R067",
       "state": "NJ"
     },
     {
       "id": "R046",
       "name": "Nanuet",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R046",
       "state": "NY"
     },
@@ -116,7 +116,7 @@
     {
       "id": "R261",
       "name": "Ridge Hill",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R261",
       "state": "NY"
     },
@@ -130,7 +130,7 @@
     {
       "id": "R060",
       "name": "Roosevelt Field",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R060",
       "state": "NY"
     },
@@ -165,21 +165,21 @@
     {
       "id": "R152",
       "name": "Staten Island",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R152",
       "state": "NY"
     },
     {
       "id": "R107",
       "name": "Syracuse",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R107",
       "state": "NY"
     },
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-11-28T13:26:52.811315+00:00",
+  "lastSuccess": "2026-11-28T21:11:43.722112+00:00",
   "notifications": "not configured"
 }
