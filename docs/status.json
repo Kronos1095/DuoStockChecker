@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:04:00.917719+00:00",
+  "updated": "2026-11-29T10:13:17.206203+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -11,7 +11,7 @@
     {
       "id": "R755",
       "name": "American Dream",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R755",
       "state": "NJ"
     },
@@ -88,7 +88,7 @@
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R067",
       "state": "NJ"
     },
@@ -130,7 +130,7 @@
     {
       "id": "R060",
       "name": "Roosevelt Field",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R060",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-11-29T02:04:00.917719+00:00",
+  "lastSuccess": "2026-11-29T10:13:17.206203+00:00",
   "notifications": "not configured"
 }
