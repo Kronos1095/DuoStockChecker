@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:11:43.722112+00:00",
+  "updated": "2026-11-29T02:04:00.917719+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -74,14 +74,14 @@
     {
       "id": "R415",
       "name": "Grand Central",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R415",
       "state": "NY"
     },
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R327",
       "state": "NY"
     },
@@ -165,14 +165,14 @@
     {
       "id": "R152",
       "name": "Staten Island",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R152",
       "state": "NY"
     },
     {
       "id": "R107",
       "name": "Syracuse",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R107",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-11-28T21:11:43.722112+00:00",
+  "lastSuccess": "2026-11-29T02:04:00.917719+00:00",
   "notifications": "not configured"
 }
