@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:42:47.825607+00:00",
+  "updated": "2026-11-30T00:50:19.893137+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -116,7 +116,7 @@
     {
       "id": "R261",
       "name": "Ridge Hill",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R261",
       "state": "NY"
     },
@@ -179,7 +179,7 @@
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -242,7 +242,7 @@
     {
       "id": "R325",
       "name": "Willowbrook",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R325",
       "state": "NJ"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-11-29T18:42:47.825607+00:00",
+  "lastSuccess": "2026-11-30T00:50:19.893137+00:00",
   "notifications": "not configured"
 }
