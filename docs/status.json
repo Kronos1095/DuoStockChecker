@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:54:11.501122+00:00",
+  "updated": "2026-12-03T10:53:04.903812+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -18,21 +18,21 @@
     {
       "id": "R104",
       "name": "Bridgewater",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R104",
       "state": "NJ"
     },
     {
       "id": "R206",
       "name": "Cherry Hill",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R206",
       "state": "NJ"
     },
     {
       "id": "R017",
       "name": "Crossgates",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R017",
       "state": "NY"
     },
@@ -46,21 +46,21 @@
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R140",
       "state": "NY"
     },
     {
       "id": "R095",
       "name": "Fifth Avenue",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R095",
       "state": "NY"
     },
     {
       "id": "R138",
       "name": "Freehold Raceway Mall",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R138",
       "state": "NJ"
     },
@@ -81,56 +81,56 @@
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R327",
       "state": "NY"
     },
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R067",
       "state": "NJ"
     },
     {
       "id": "R046",
       "name": "Nanuet",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R046",
       "state": "NY"
     },
     {
       "id": "R549",
       "name": "Quaker Bridge",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R549",
       "state": "NJ"
     },
     {
       "id": "R612",
       "name": "Queens Center",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R612",
       "state": "NY"
     },
     {
       "id": "R261",
       "name": "Ridge Hill",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R261",
       "state": "NY"
     },
     {
       "id": "R103",
       "name": "Rockaway",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R103",
       "state": "NJ"
     },
     {
       "id": "R060",
       "name": "Roosevelt Field",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R060",
       "state": "NY"
     },
@@ -144,7 +144,7 @@
     {
       "id": "R043",
       "name": "Short Hills",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R043",
       "state": "NJ"
     },
@@ -158,42 +158,42 @@
     {
       "id": "R032",
       "name": "SoHo",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R032",
       "state": "NY"
     },
     {
       "id": "R152",
       "name": "Staten Island",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R152",
       "state": "NY"
     },
     {
       "id": "R107",
       "name": "Syracuse",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R107",
       "state": "NY"
     },
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R753",
       "state": "NY"
     },
     {
       "id": "R061",
       "name": "The Westchester",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R061",
       "state": "NY"
     },
     {
       "id": "R013",
       "name": "Tice's Corner",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R013",
       "state": "NJ"
     },
@@ -207,28 +207,28 @@
     {
       "id": "R251",
       "name": "Upper West Side",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R251",
       "state": "NY"
     },
     {
       "id": "R016",
       "name": "Walden Galleria",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R016",
       "state": "NY"
     },
     {
       "id": "R068",
       "name": "Walt Whitman",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R068",
       "state": "NY"
     },
     {
       "id": "R250",
       "name": "West 14th Street",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R250",
       "state": "NY"
     },
@@ -242,19 +242,19 @@
     {
       "id": "R325",
       "name": "Willowbrook",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R325",
       "state": "NJ"
     },
     {
       "id": "R654",
       "name": "World Trade Center",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R654",
       "state": "NY"
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-02T08:54:11.501122+00:00",
+  "lastSuccess": "2026-12-03T10:53:04.903812+00:00",
   "notifications": "not configured"
 }
