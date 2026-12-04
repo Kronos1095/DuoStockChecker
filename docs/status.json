@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:53:04.903812+00:00",
+  "updated": "2026-12-04T07:17:35.577407+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -32,21 +32,21 @@
     {
       "id": "R017",
       "name": "Crossgates",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R017",
       "state": "NY"
     },
     {
       "id": "R715",
       "name": "Downtown Brooklyn",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R715",
       "state": "NY"
     },
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R140",
       "state": "NY"
     },
@@ -67,7 +67,7 @@
     {
       "id": "R117",
       "name": "Garden State Plaza",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R117",
       "state": "NJ"
     },
@@ -81,14 +81,14 @@
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R327",
       "state": "NY"
     },
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R067",
       "state": "NJ"
     },
@@ -102,7 +102,7 @@
     {
       "id": "R549",
       "name": "Quaker Bridge",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R549",
       "state": "NJ"
     },
@@ -151,7 +151,7 @@
     {
       "id": "R139",
       "name": "Smith Haven",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R139",
       "state": "NY"
     },
@@ -179,7 +179,7 @@
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -235,7 +235,7 @@
     {
       "id": "R594",
       "name": "Williamsburg",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R594",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-03T10:53:04.903812+00:00",
+  "lastSuccess": "2026-12-04T07:17:35.577407+00:00",
   "notifications": "not configured"
 }
