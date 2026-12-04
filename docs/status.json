@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:04:31.918028+00:00",
+  "updated": "2026-12-04T23:09:52.888226+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -11,7 +11,7 @@
     {
       "id": "R755",
       "name": "American Dream",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R755",
       "state": "NJ"
     },
@@ -53,7 +53,7 @@
     {
       "id": "R095",
       "name": "Fifth Avenue",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R095",
       "state": "NY"
     },
@@ -74,7 +74,7 @@
     {
       "id": "R415",
       "name": "Grand Central",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R415",
       "state": "NY"
     },
@@ -102,7 +102,7 @@
     {
       "id": "R549",
       "name": "Quaker Bridge",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R549",
       "state": "NJ"
     },
@@ -137,7 +137,7 @@
     {
       "id": "R088",
       "name": "Sagemore",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R088",
       "state": "NJ"
     },
@@ -179,7 +179,7 @@
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -200,7 +200,7 @@
     {
       "id": "R582",
       "name": "Upper East Side",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R582",
       "state": "NY"
     },
@@ -214,14 +214,14 @@
     {
       "id": "R016",
       "name": "Walden Galleria",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R016",
       "state": "NY"
     },
     {
       "id": "R068",
       "name": "Walt Whitman",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R068",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-04T16:04:31.918028+00:00",
+  "lastSuccess": "2026-12-04T23:09:52.888226+00:00",
   "notifications": "not configured"
 }
