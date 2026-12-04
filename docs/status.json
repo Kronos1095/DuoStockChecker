@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:17:35.577407+00:00",
+  "updated": "2026-12-04T16:04:31.918028+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -46,14 +46,14 @@
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R140",
       "state": "NY"
     },
     {
       "id": "R095",
       "name": "Fifth Avenue",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R095",
       "state": "NY"
     },
@@ -88,7 +88,7 @@
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R067",
       "state": "NJ"
     },
@@ -172,7 +172,7 @@
     {
       "id": "R107",
       "name": "Syracuse",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R107",
       "state": "NY"
     },
@@ -228,7 +228,7 @@
     {
       "id": "R250",
       "name": "West 14th Street",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R250",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-04T07:17:35.577407+00:00",
+  "lastSuccess": "2026-12-04T16:04:31.918028+00:00",
   "notifications": "not configured"
 }
