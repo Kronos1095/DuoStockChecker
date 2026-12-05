@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:30:50.486347+00:00",
+  "updated": "2026-12-05T21:27:20.664819+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -32,7 +32,7 @@
     {
       "id": "R017",
       "name": "Crossgates",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R017",
       "state": "NY"
     },
@@ -81,7 +81,7 @@
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R327",
       "state": "NY"
     },
@@ -172,7 +172,7 @@
     {
       "id": "R107",
       "name": "Syracuse",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R107",
       "state": "NY"
     },
@@ -221,14 +221,14 @@
     {
       "id": "R068",
       "name": "Walt Whitman",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R068",
       "state": "NY"
     },
     {
       "id": "R250",
       "name": "West 14th Street",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R250",
       "state": "NY"
     },
@@ -249,12 +249,12 @@
     {
       "id": "R654",
       "name": "World Trade Center",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R654",
       "state": "NY"
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-05T13:30:50.486347+00:00",
+  "lastSuccess": "2026-12-05T21:27:20.664819+00:00",
   "notifications": "not configured"
 }
