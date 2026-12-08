@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:07:20.694389+00:00",
+  "updated": "2026-12-08T20:20:34.061119+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -32,7 +32,7 @@
     {
       "id": "R017",
       "name": "Crossgates",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R017",
       "state": "NY"
     },
@@ -46,7 +46,7 @@
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R140",
       "state": "NY"
     },
@@ -193,7 +193,7 @@
     {
       "id": "R013",
       "name": "Tice's Corner",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R013",
       "state": "NJ"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-08T08:07:20.694389+00:00",
+  "lastSuccess": "2026-12-08T20:20:34.061119+00:00",
   "notifications": "not configured"
 }
