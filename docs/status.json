@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:54:17.246212+00:00",
+  "updated": "2026-12-09T18:37:50.714055+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -193,7 +193,7 @@
     {
       "id": "R013",
       "name": "Tice's Corner",
-      "status": "unavailable",
+      "status": "available",
       "storeNumber": "R013",
       "state": "NJ"
     },
@@ -214,7 +214,7 @@
     {
       "id": "R016",
       "name": "Walden Galleria",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R016",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-09T04:54:17.246212+00:00",
+  "lastSuccess": "2026-12-09T18:37:50.714055+00:00",
   "notifications": "not configured"
 }
