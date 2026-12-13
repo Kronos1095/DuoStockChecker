@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:14:18.501466+00:00",
+  "updated": "2026-12-13T00:11:24.794647+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-12T08:14:18.501466+00:00",
+  "lastSuccess": "2026-12-13T00:11:24.794647+00:00",
   "notifications": "not configured"
 }
