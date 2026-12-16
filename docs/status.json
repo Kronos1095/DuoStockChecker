@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:37:10.090567+00:00",
+  "updated": "2026-12-16T07:27:36.964062+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -32,7 +32,7 @@
     {
       "id": "R017",
       "name": "Crossgates",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R017",
       "state": "NY"
     },
@@ -137,7 +137,7 @@
     {
       "id": "R088",
       "name": "Sagemore",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R088",
       "state": "NJ"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-15T15:37:10.090567+00:00",
+  "lastSuccess": "2026-12-16T07:27:36.964062+00:00",
   "notifications": "not configured"
 }
