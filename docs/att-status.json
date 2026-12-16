@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T07:27:37.878414+00:00",
+  "updated": "2026-12-16T18:13:42.750230+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
-  "health": "ok",
+  "health": "partial",
   "coverage": "ZIP searches only; complete NY/NJ store coverage is not verified.",
-  "searchesChecked": 24,
+  "searchesChecked": 20,
   "searchesTotal": 24,
   "searches": [
     {
@@ -130,26 +130,22 @@
     },
     {
       "zip": "08648",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
+      "status": "unknown",
       "stores": []
     },
     {
       "zip": "08002",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
+      "status": "unknown",
       "stores": []
     },
     {
       "zip": "08053",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
+      "status": "unknown",
       "stores": []
     },
     {
       "zip": "08401",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
+      "status": "unknown",
       "stores": []
     }
   ],
