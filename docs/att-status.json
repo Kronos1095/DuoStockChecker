@@ -1,78 +1,258 @@
 {
-  "updated": "2026-12-17T11:56:20.778892+00:00",
+  "updated": "2026-12-17T17:39:30.922772+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
   "health": "partial",
   "coverage": "ZIP searches only; complete NY/NJ store coverage is not verified.",
-  "searchesChecked": 20,
+  "searchesChecked": 23,
   "searchesTotal": 24,
   "searches": [
     {
       "zip": "10001",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM86",
+          "inventoryId": "EM86",
+          "name": "Newport Centre Mall",
+          "state": "NJ",
+          "city": "Jersey City",
+          "postal": "07310",
+          "status": "available",
+          "reportedQuantity": 3.0
+        }
+      ]
     },
     {
       "zip": "10314",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM81",
+          "inventoryId": "EM81",
+          "name": "Linden Aviation Plaza",
+          "state": "NJ",
+          "city": "Linden",
+          "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM86",
+          "inventoryId": "EM86",
+          "name": "Newport Centre Mall",
+          "state": "NJ",
+          "city": "Jersey City",
+          "postal": "07310",
+          "status": "available",
+          "reportedQuantity": 3.0
+        }
+      ]
     },
     {
       "zip": "10451",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMR9",
+          "inventoryId": "EMR9",
+          "name": "Washington Heights",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10033",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMP1",
+          "inventoryId": "EMP1",
+          "name": "16 E Fordham",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10468",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMS3",
+          "inventoryId": "EMS3",
+          "name": "Junction Boulevard",
+          "state": "NY",
+          "city": "Corona",
+          "postal": "11368",
+          "status": "available",
+          "reportedQuantity": 1.0
+        }
+      ]
     },
     {
       "zip": "11201",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM86",
+          "inventoryId": "EM86",
+          "name": "Newport Centre Mall",
+          "state": "NJ",
+          "city": "Jersey City",
+          "postal": "07310",
+          "status": "available",
+          "reportedQuantity": 3.0
+        }
+      ]
     },
     {
       "zip": "11373",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMS3",
+          "inventoryId": "EMS3",
+          "name": "Junction Boulevard",
+          "state": "NY",
+          "city": "Corona",
+          "postal": "11368",
+          "status": "available",
+          "reportedQuantity": 1.0
+        }
+      ]
     },
     {
       "zip": "11530",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMS3",
+          "inventoryId": "EMS3",
+          "name": "Junction Boulevard",
+          "state": "NY",
+          "city": "Corona",
+          "postal": "11368",
+          "status": "available",
+          "reportedQuantity": 1.0
+        }
+      ]
     },
     {
       "zip": "11746",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMF8",
+          "inventoryId": "EMF8",
+          "name": "Deer Park",
+          "state": "NY",
+          "city": "North Babylon",
+          "postal": "11703",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "11755",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMF8",
+          "inventoryId": "EMF8",
+          "name": "Deer Park",
+          "state": "NY",
+          "city": "North Babylon",
+          "postal": "11703",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "10601",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMP1",
+          "inventoryId": "EMP1",
+          "name": "16 E Fordham",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10468",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMR9",
+          "inventoryId": "EMR9",
+          "name": "Washington Heights",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10033",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "10954",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMV9",
+          "inventoryId": "EMV9",
+          "name": "Center City Mall",
+          "state": "NJ",
+          "city": "Paterson",
+          "postal": "07505",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMP1",
+          "inventoryId": "EMP1",
+          "name": "16 E Fordham",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10468",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMR9",
+          "inventoryId": "EMR9",
+          "name": "Washington Heights",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10033",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "12203",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "YA22",
+          "inventoryId": "YA22",
+          "name": "Queensbury",
+          "state": "NY",
+          "city": "Queensbury",
+          "postal": "12804",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "YA27",
+          "inventoryId": "YA27",
+          "name": "Kingston",
+          "state": "NY",
+          "city": "Kingston",
+          "postal": "12401",
+          "status": "available",
+          "reportedQuantity": 4.0
+        }
+      ]
     },
     {
       "zip": "13204",
@@ -84,6 +264,16 @@
       "zip": "14225",
       "status": "checked",
       "stores": [
+        {
+          "id": "YB27",
+          "inventoryId": "YB27",
+          "name": "Tonawanda",
+          "state": "NY",
+          "city": "Tonawanda",
+          "postal": "14150",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
         {
           "id": "YB24",
           "inventoryId": "YB24",
@@ -104,39 +294,149 @@
     },
     {
       "zip": "07001",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM81",
+          "inventoryId": "EM81",
+          "name": "Linden Aviation Plaza",
+          "state": "NJ",
+          "city": "Linden",
+          "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM86",
+          "inventoryId": "EM86",
+          "name": "Newport Centre Mall",
+          "state": "NJ",
+          "city": "Jersey City",
+          "postal": "07310",
+          "status": "available",
+          "reportedQuantity": 3.0
+        }
+      ]
     },
     {
       "zip": "07601",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMR9",
+          "inventoryId": "EMR9",
+          "name": "Washington Heights",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10033",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMV9",
+          "inventoryId": "EMV9",
+          "name": "Center City Mall",
+          "state": "NJ",
+          "city": "Paterson",
+          "postal": "07505",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMP1",
+          "inventoryId": "EMP1",
+          "name": "16 E Fordham",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10468",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "07470",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMV9",
+          "inventoryId": "EMV9",
+          "name": "Center City Mall",
+          "state": "NJ",
+          "city": "Paterson",
+          "postal": "07505",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMR9",
+          "inventoryId": "EMR9",
+          "name": "Washington Heights",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10033",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "07866",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EMV9",
+          "inventoryId": "EMV9",
+          "name": "Center City Mall",
+          "state": "NJ",
+          "city": "Paterson",
+          "postal": "07505",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM81",
+          "inventoryId": "EM81",
+          "name": "Linden Aviation Plaza",
+          "state": "NJ",
+          "city": "Linden",
+          "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "08807",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM81",
+          "inventoryId": "EM81",
+          "name": "Linden Aviation Plaza",
+          "state": "NJ",
+          "city": "Linden",
+          "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "07728",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM81",
+          "inventoryId": "EM81",
+          "name": "Linden Aviation Plaza",
+          "state": "NJ",
+          "city": "Linden",
+          "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "08648",
@@ -145,21 +445,154 @@
     },
     {
       "zip": "08002",
-      "status": "unknown",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "PB25",
+          "inventoryId": "PB25",
+          "name": "Deptford Center",
+          "state": "NJ",
+          "city": "Deptford",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "08053",
-      "status": "unknown",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "PB25",
+          "inventoryId": "PB25",
+          "name": "Deptford Center",
+          "state": "NJ",
+          "city": "Deptford",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "08401",
-      "status": "unknown",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "PB25",
+          "inventoryId": "PB25",
+          "name": "Deptford Center",
+          "state": "NJ",
+          "city": "Deptford",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     }
   ],
   "stores": [
+    {
+      "id": "EM86",
+      "inventoryId": "EM86",
+      "name": "Newport Centre Mall",
+      "state": "NJ",
+      "city": "Jersey City",
+      "postal": "07310",
+      "status": "available",
+      "reportedQuantity": 3.0
+    },
+    {
+      "id": "EM81",
+      "inventoryId": "EM81",
+      "name": "Linden Aviation Plaza",
+      "state": "NJ",
+      "city": "Linden",
+      "postal": "07036",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMR9",
+      "inventoryId": "EMR9",
+      "name": "Washington Heights",
+      "state": "NY",
+      "city": "New York",
+      "postal": "10033",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMP1",
+      "inventoryId": "EMP1",
+      "name": "16 E Fordham",
+      "state": "NY",
+      "city": "Bronx",
+      "postal": "10468",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMS3",
+      "inventoryId": "EMS3",
+      "name": "Junction Boulevard",
+      "state": "NY",
+      "city": "Corona",
+      "postal": "11368",
+      "status": "available",
+      "reportedQuantity": 1.0
+    },
+    {
+      "id": "EMF8",
+      "inventoryId": "EMF8",
+      "name": "Deer Park",
+      "state": "NY",
+      "city": "North Babylon",
+      "postal": "11703",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMV9",
+      "inventoryId": "EMV9",
+      "name": "Center City Mall",
+      "state": "NJ",
+      "city": "Paterson",
+      "postal": "07505",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "YA22",
+      "inventoryId": "YA22",
+      "name": "Queensbury",
+      "state": "NY",
+      "city": "Queensbury",
+      "postal": "12804",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "YA27",
+      "inventoryId": "YA27",
+      "name": "Kingston",
+      "state": "NY",
+      "city": "Kingston",
+      "postal": "12401",
+      "status": "available",
+      "reportedQuantity": 4.0
+    },
+    {
+      "id": "YB27",
+      "inventoryId": "YB27",
+      "name": "Tonawanda",
+      "state": "NY",
+      "city": "Tonawanda",
+      "postal": "14150",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
     {
       "id": "YB24",
       "inventoryId": "YB24",
@@ -169,6 +602,16 @@
       "postal": "14127",
       "status": "available",
       "reportedQuantity": 3.0
+    },
+    {
+      "id": "PB25",
+      "inventoryId": "PB25",
+      "name": "Deptford Center",
+      "state": "NJ",
+      "city": "Deptford",
+      "postal": "08096",
+      "status": "available",
+      "reportedQuantity": 2.0
     }
   ],
   "product": "sku57765v2",

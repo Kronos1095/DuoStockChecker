@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T11:56:19.607808+00:00",
+  "updated": "2026-12-17T17:39:30.124818+00:00",
   "product": "MK1E4LL/A",
-  "health": "ok",
+  "health": "partial",
   "message": "Apple regional pickup searches",
   "coverage": "Regional ZIP searches; complete NY/NJ coverage is not independently verified.",
   "searchesChecked": 16,
@@ -46,7 +46,7 @@
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R140",
       "state": "NY"
     },
@@ -81,7 +81,7 @@
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R327",
       "state": "NY"
     },
@@ -95,7 +95,7 @@
     {
       "id": "R046",
       "name": "Nanuet",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R046",
       "state": "NY"
     },
@@ -109,7 +109,7 @@
     {
       "id": "R612",
       "name": "Queens Center",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R612",
       "state": "NY"
     },
@@ -179,7 +179,7 @@
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -193,7 +193,7 @@
     {
       "id": "R013",
       "name": "Tice's Corner",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R013",
       "state": "NJ"
     },
@@ -228,7 +228,7 @@
     {
       "id": "R250",
       "name": "West 14th Street",
-      "status": "available",
+      "status": "unknown",
       "storeNumber": "R250",
       "state": "NY"
     },
