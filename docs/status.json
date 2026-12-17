@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T18:13:41.948886+00:00",
+  "updated": "2026-12-17T00:08:14.016144+00:00",
   "product": "MK1E4LL/A",
-  "health": "partial",
+  "health": "ok",
   "message": "Apple regional pickup searches",
   "coverage": "Regional ZIP searches; complete NY/NJ coverage is not independently verified.",
   "searchesChecked": 16,
@@ -11,7 +11,7 @@
     {
       "id": "R755",
       "name": "American Dream",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R755",
       "state": "NJ"
     },
@@ -53,7 +53,7 @@
     {
       "id": "R095",
       "name": "Fifth Avenue",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R095",
       "state": "NY"
     },
@@ -74,7 +74,7 @@
     {
       "id": "R415",
       "name": "Grand Central",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R415",
       "state": "NY"
     },
@@ -88,7 +88,7 @@
     {
       "id": "R067",
       "name": "Menlo Park",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R067",
       "state": "NJ"
     },
@@ -116,21 +116,21 @@
     {
       "id": "R261",
       "name": "Ridge Hill",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R261",
       "state": "NY"
     },
     {
       "id": "R103",
       "name": "Rockaway",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R103",
       "state": "NJ"
     },
     {
       "id": "R060",
       "name": "Roosevelt Field",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R060",
       "state": "NY"
     },
@@ -144,28 +144,28 @@
     {
       "id": "R043",
       "name": "Short Hills",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R043",
       "state": "NJ"
     },
     {
       "id": "R139",
       "name": "Smith Haven",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R139",
       "state": "NY"
     },
     {
       "id": "R032",
       "name": "SoHo",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R032",
       "state": "NY"
     },
     {
       "id": "R152",
       "name": "Staten Island",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R152",
       "state": "NY"
     },
@@ -186,7 +186,7 @@
     {
       "id": "R061",
       "name": "The Westchester",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R061",
       "state": "NY"
     },
@@ -200,14 +200,14 @@
     {
       "id": "R582",
       "name": "Upper East Side",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R582",
       "state": "NY"
     },
     {
       "id": "R251",
       "name": "Upper West Side",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R251",
       "state": "NY"
     },
@@ -221,7 +221,7 @@
     {
       "id": "R068",
       "name": "Walt Whitman",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R068",
       "state": "NY"
     },
@@ -242,19 +242,19 @@
     {
       "id": "R325",
       "name": "Willowbrook",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R325",
       "state": "NJ"
     },
     {
       "id": "R654",
       "name": "World Trade Center",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R654",
       "state": "NY"
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-16T07:27:36.964062+00:00",
+  "lastSuccess": "2026-12-17T00:08:14.016144+00:00",
   "notifications": "not configured"
 }

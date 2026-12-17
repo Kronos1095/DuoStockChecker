@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:13:42.750230+00:00",
+  "updated": "2026-12-17T00:08:14.467008+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -82,9 +82,19 @@
     },
     {
       "zip": "14225",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "YB24",
+          "inventoryId": "YB24",
+          "name": "Quaker Crossing",
+          "state": "NY",
+          "city": "Orchard Park",
+          "postal": "14127",
+          "status": "available",
+          "reportedQuantity": 3.0
+        }
+      ]
     },
     {
       "zip": "14564",
@@ -149,7 +159,18 @@
       "stores": []
     }
   ],
-  "stores": [],
+  "stores": [
+    {
+      "id": "YB24",
+      "inventoryId": "YB24",
+      "name": "Quaker Crossing",
+      "state": "NY",
+      "city": "Orchard Park",
+      "postal": "14127",
+      "status": "available",
+      "reportedQuantity": 3.0
+    }
+  ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
   "lastSuccess": "2026-12-16T07:27:37.878414+00:00",
