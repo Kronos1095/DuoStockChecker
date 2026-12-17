@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T17:39:30.922772+00:00",
+  "updated": "2026-12-17T21:30:12.315442+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
-  "health": "partial",
+  "health": "ok",
   "coverage": "ZIP searches only; complete NY/NJ store coverage is not verified.",
-  "searchesChecked": 23,
+  "searchesChecked": 24,
   "searchesTotal": 24,
   "searches": [
     {
@@ -20,6 +20,16 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMG9",
+          "inventoryId": "EMG9",
+          "name": "Fulton Street",
+          "state": "NY",
+          "city": "Brooklyn",
+          "postal": "11201",
+          "status": "available",
           "reportedQuantity": 3.0
         }
       ]
@@ -28,6 +38,16 @@
       "zip": "10314",
       "status": "checked",
       "stores": [
+        {
+          "id": "EM58",
+          "inventoryId": "EM58",
+          "name": "Jersey Gardens Mall",
+          "state": "NJ",
+          "city": "Elizabeth",
+          "postal": "07201",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
         {
           "id": "EM81",
           "inventoryId": "EM81",
@@ -39,12 +59,42 @@
           "reportedQuantity": 2.0
         },
         {
+          "id": "K183",
+          "inventoryId": "K183",
+          "name": "Newark",
+          "state": "NJ",
+          "city": "Newark",
+          "postal": "07105",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMV3",
+          "inventoryId": "EMV3",
+          "name": "Union Rt 22",
+          "state": "NJ",
+          "city": "Union",
+          "postal": "07083",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
           "state": "NJ",
           "city": "Jersey City",
           "postal": "07310",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMG9",
+          "inventoryId": "EMG9",
+          "name": "Fulton Street",
+          "state": "NY",
+          "city": "Brooklyn",
+          "postal": "11201",
           "status": "available",
           "reportedQuantity": 3.0
         }
@@ -83,6 +133,16 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
+        },
+        {
+          "id": "EM13",
+          "inventoryId": "EM13",
+          "name": "Bay Plaza",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10475",
+          "status": "available",
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -91,6 +151,16 @@
       "status": "checked",
       "stores": [
         {
+          "id": "EMG9",
+          "inventoryId": "EMG9",
+          "name": "Fulton Street",
+          "state": "NY",
+          "city": "Brooklyn",
+          "postal": "11201",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -98,7 +168,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 3.0
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -123,6 +193,26 @@
       "status": "checked",
       "stores": [
         {
+          "id": "LQN9",
+          "inventoryId": "LQN9",
+          "name": "Garden City",
+          "state": "NY",
+          "city": "Garden City",
+          "postal": "11530",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "IBXY",
+          "inventoryId": "IBXY",
+          "name": "Green Acres Commons",
+          "state": "NY",
+          "city": "Valley Stream",
+          "postal": "11581",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
           "id": "EMS3",
           "inventoryId": "EMS3",
           "name": "Junction Boulevard",
@@ -131,6 +221,16 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
+        },
+        {
+          "id": "EM13",
+          "inventoryId": "EM13",
+          "name": "Bay Plaza",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10475",
+          "status": "available",
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -145,6 +245,26 @@
           "state": "NY",
           "city": "North Babylon",
           "postal": "11703",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "LQN9",
+          "inventoryId": "LQN9",
+          "name": "Garden City",
+          "state": "NY",
+          "city": "Garden City",
+          "postal": "11530",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "IBXY",
+          "inventoryId": "IBXY",
+          "name": "Green Acres Commons",
+          "state": "NY",
+          "city": "Valley Stream",
+          "postal": "11581",
           "status": "available",
           "reportedQuantity": 2.0
         }
@@ -163,6 +283,36 @@
           "postal": "11703",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMK7",
+          "inventoryId": "EMK7",
+          "name": "Shirley",
+          "state": "NY",
+          "city": "Shirley",
+          "postal": "11967",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "PN40",
+          "inventoryId": "PN40",
+          "name": "Riverhead",
+          "state": "NY",
+          "city": "Riverhead",
+          "postal": "11901",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "LQN9",
+          "inventoryId": "LQN9",
+          "name": "Garden City",
+          "state": "NY",
+          "city": "Garden City",
+          "postal": "11530",
+          "status": "available",
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -170,6 +320,26 @@
       "zip": "10601",
       "status": "checked",
       "stores": [
+        {
+          "id": "8ITM",
+          "inventoryId": "8ITM",
+          "name": "Cross County Shopping Center",
+          "state": "NY",
+          "city": "Yonkers",
+          "postal": "10704",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM13",
+          "inventoryId": "EM13",
+          "name": "Bay Plaza",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10475",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
         {
           "id": "EMP1",
           "inventoryId": "EMP1",
@@ -189,6 +359,16 @@
           "postal": "10033",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "AOC7",
+          "inventoryId": "AOC7",
+          "name": "Hackensack",
+          "state": "NJ",
+          "city": "Hackensack",
+          "postal": "07601",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -196,6 +376,26 @@
       "zip": "10954",
       "status": "checked",
       "stores": [
+        {
+          "id": "AOC7",
+          "inventoryId": "AOC7",
+          "name": "Hackensack",
+          "state": "NJ",
+          "city": "Hackensack",
+          "postal": "07601",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "8ITM",
+          "inventoryId": "8ITM",
+          "name": "Cross County Shopping Center",
+          "state": "NY",
+          "city": "Yonkers",
+          "postal": "10704",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
         {
           "id": "EMV9",
           "inventoryId": "EMV9",
@@ -225,6 +425,26 @@
           "postal": "10033",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM13",
+          "inventoryId": "EM13",
+          "name": "Bay Plaza",
+          "state": "NY",
+          "city": "Bronx",
+          "postal": "10475",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "EM79",
+          "inventoryId": "EM79",
+          "name": "Clifton Rt 3 Plaza",
+          "state": "NJ",
+          "city": "Clifton",
+          "postal": "07012",
+          "status": "available",
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -232,6 +452,16 @@
       "zip": "12203",
       "status": "checked",
       "stores": [
+        {
+          "id": "YA28",
+          "inventoryId": "YA28",
+          "name": "Crossgates Mall",
+          "state": "NY",
+          "city": "Albany",
+          "postal": "12203",
+          "status": "available",
+          "reportedQuantity": 4.0
+        },
         {
           "id": "YA22",
           "inventoryId": "YA22",
@@ -273,24 +503,24 @@
           "postal": "14150",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "YB24",
-          "inventoryId": "YB24",
-          "name": "Quaker Crossing",
-          "state": "NY",
-          "city": "Orchard Park",
-          "postal": "14127",
-          "status": "available",
-          "reportedQuantity": 3.0
         }
       ]
     },
     {
       "zip": "14564",
-      "status": "unavailable",
-      "message": "AT&T reports items out of stock for this ZIP search.",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "YR22",
+          "inventoryId": "YR22",
+          "name": "Greece",
+          "state": "NY",
+          "city": "Greece",
+          "postal": "14626",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "07001",
@@ -307,6 +537,36 @@
           "reportedQuantity": 2.0
         },
         {
+          "id": "EM58",
+          "inventoryId": "EM58",
+          "name": "Jersey Gardens Mall",
+          "state": "NJ",
+          "city": "Elizabeth",
+          "postal": "07201",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMV3",
+          "inventoryId": "EMV3",
+          "name": "Union Rt 22",
+          "state": "NJ",
+          "city": "Union",
+          "postal": "07083",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "K183",
+          "inventoryId": "K183",
+          "name": "Newark",
+          "state": "NJ",
+          "city": "Newark",
+          "postal": "07105",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -314,7 +574,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 3.0
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -322,6 +582,26 @@
       "zip": "07601",
       "status": "checked",
       "stores": [
+        {
+          "id": "AOC7",
+          "inventoryId": "AOC7",
+          "name": "Hackensack",
+          "state": "NJ",
+          "city": "Hackensack",
+          "postal": "07601",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM79",
+          "inventoryId": "EM79",
+          "name": "Clifton Rt 3 Plaza",
+          "state": "NJ",
+          "city": "Clifton",
+          "postal": "07012",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
         {
           "id": "EMR9",
           "inventoryId": "EMR9",
@@ -369,6 +649,36 @@
           "reportedQuantity": 2.0
         },
         {
+          "id": "EM79",
+          "inventoryId": "EM79",
+          "name": "Clifton Rt 3 Plaza",
+          "state": "NJ",
+          "city": "Clifton",
+          "postal": "07012",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "AOC7",
+          "inventoryId": "AOC7",
+          "name": "Hackensack",
+          "state": "NJ",
+          "city": "Hackensack",
+          "postal": "07601",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "K183",
+          "inventoryId": "K183",
+          "name": "Newark",
+          "state": "NJ",
+          "city": "Newark",
+          "postal": "07105",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
           "id": "EMR9",
           "inventoryId": "EMR9",
           "name": "Washington Heights",
@@ -377,6 +687,16 @@
           "postal": "10033",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMV3",
+          "inventoryId": "EMV3",
+          "name": "Union Rt 22",
+          "state": "NJ",
+          "city": "Union",
+          "postal": "07083",
+          "status": "available",
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -395,12 +715,72 @@
           "reportedQuantity": 2.0
         },
         {
+          "id": "EMV3",
+          "inventoryId": "EMV3",
+          "name": "Union Rt 22",
+          "state": "NJ",
+          "city": "Union",
+          "postal": "07083",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "EM79",
+          "inventoryId": "EM79",
+          "name": "Clifton Rt 3 Plaza",
+          "state": "NJ",
+          "city": "Clifton",
+          "postal": "07012",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
+          "id": "K183",
+          "inventoryId": "K183",
+          "name": "Newark",
+          "state": "NJ",
+          "city": "Newark",
+          "postal": "07105",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EM44",
+          "inventoryId": "EM44",
+          "name": "Bridgewater Commons Mall",
+          "state": "NJ",
+          "city": "Bridgewater",
+          "postal": "08807",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
           "id": "EM81",
           "inventoryId": "EM81",
           "name": "Linden Aviation Plaza",
           "state": "NJ",
           "city": "Linden",
           "postal": "07036",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM58",
+          "inventoryId": "EM58",
+          "name": "Jersey Gardens Mall",
+          "state": "NJ",
+          "city": "Elizabeth",
+          "postal": "07201",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "AOC7",
+          "inventoryId": "AOC7",
+          "name": "Hackensack",
+          "state": "NJ",
+          "city": "Hackensack",
+          "postal": "07601",
           "status": "available",
           "reportedQuantity": 2.0
         }
@@ -411,6 +791,26 @@
       "status": "checked",
       "stores": [
         {
+          "id": "EM44",
+          "inventoryId": "EM44",
+          "name": "Bridgewater Commons Mall",
+          "state": "NJ",
+          "city": "Bridgewater",
+          "postal": "08807",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "EMV3",
+          "inventoryId": "EMV3",
+          "name": "Union Rt 22",
+          "state": "NJ",
+          "city": "Union",
+          "postal": "07083",
+          "status": "available",
+          "reportedQuantity": 3.0
+        },
+        {
           "id": "EM81",
           "inventoryId": "EM81",
           "name": "Linden Aviation Plaza",
@@ -419,6 +819,26 @@
           "postal": "07036",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM58",
+          "inventoryId": "EM58",
+          "name": "Jersey Gardens Mall",
+          "state": "NJ",
+          "city": "Elizabeth",
+          "postal": "07201",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "K183",
+          "inventoryId": "K183",
+          "name": "Newark",
+          "state": "NJ",
+          "city": "Newark",
+          "postal": "07105",
+          "status": "available",
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -440,8 +860,19 @@
     },
     {
       "zip": "08648",
-      "status": "unknown",
-      "stores": []
+      "status": "checked",
+      "stores": [
+        {
+          "id": "EM44",
+          "inventoryId": "EM44",
+          "name": "Bridgewater Commons Mall",
+          "state": "NJ",
+          "city": "Bridgewater",
+          "postal": "08807",
+          "status": "available",
+          "reportedQuantity": 2.0
+        }
+      ]
     },
     {
       "zip": "08002",
@@ -453,6 +884,16 @@
           "name": "Deptford Center",
           "state": "NJ",
           "city": "Deptford",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "PB04",
+          "inventoryId": "PB04",
+          "name": "Deptford Mall",
+          "state": "NJ",
+          "city": "Woodbury",
           "postal": "08096",
           "status": "available",
           "reportedQuantity": 2.0
@@ -472,6 +913,16 @@
           "postal": "08096",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "PB04",
+          "inventoryId": "PB04",
+          "name": "Deptford Mall",
+          "state": "NJ",
+          "city": "Woodbury",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -480,11 +931,31 @@
       "status": "checked",
       "stores": [
         {
+          "id": "PB05",
+          "inventoryId": "PB05",
+          "name": "Consumer Square",
+          "state": "NJ",
+          "city": "Mays Landing",
+          "postal": "08330",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
           "id": "PB25",
           "inventoryId": "PB25",
           "name": "Deptford Center",
           "state": "NJ",
           "city": "Deptford",
+          "postal": "08096",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
+          "id": "PB04",
+          "inventoryId": "PB04",
+          "name": "Deptford Mall",
+          "state": "NJ",
+          "city": "Woodbury",
           "postal": "08096",
           "status": "available",
           "reportedQuantity": 2.0
@@ -501,7 +972,27 @@
       "city": "Jersey City",
       "postal": "07310",
       "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMG9",
+      "inventoryId": "EMG9",
+      "name": "Fulton Street",
+      "state": "NY",
+      "city": "Brooklyn",
+      "postal": "11201",
+      "status": "available",
       "reportedQuantity": 3.0
+    },
+    {
+      "id": "EM58",
+      "inventoryId": "EM58",
+      "name": "Jersey Gardens Mall",
+      "state": "NJ",
+      "city": "Elizabeth",
+      "postal": "07201",
+      "status": "available",
+      "reportedQuantity": 2.0
     },
     {
       "id": "EM81",
@@ -512,6 +1003,26 @@
       "postal": "07036",
       "status": "available",
       "reportedQuantity": 2.0
+    },
+    {
+      "id": "K183",
+      "inventoryId": "K183",
+      "name": "Newark",
+      "state": "NJ",
+      "city": "Newark",
+      "postal": "07105",
+      "status": "available",
+      "reportedQuantity": 1.0
+    },
+    {
+      "id": "EMV3",
+      "inventoryId": "EMV3",
+      "name": "Union Rt 22",
+      "state": "NJ",
+      "city": "Union",
+      "postal": "07083",
+      "status": "available",
+      "reportedQuantity": 3.0
     },
     {
       "id": "EMR9",
@@ -544,12 +1055,82 @@
       "reportedQuantity": 1.0
     },
     {
+      "id": "EM13",
+      "inventoryId": "EM13",
+      "name": "Bay Plaza",
+      "state": "NY",
+      "city": "Bronx",
+      "postal": "10475",
+      "status": "available",
+      "reportedQuantity": 3.0
+    },
+    {
+      "id": "LQN9",
+      "inventoryId": "LQN9",
+      "name": "Garden City",
+      "state": "NY",
+      "city": "Garden City",
+      "postal": "11530",
+      "status": "available",
+      "reportedQuantity": 3.0
+    },
+    {
+      "id": "IBXY",
+      "inventoryId": "IBXY",
+      "name": "Green Acres Commons",
+      "state": "NY",
+      "city": "Valley Stream",
+      "postal": "11581",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
       "id": "EMF8",
       "inventoryId": "EMF8",
       "name": "Deer Park",
       "state": "NY",
       "city": "North Babylon",
       "postal": "11703",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EMK7",
+      "inventoryId": "EMK7",
+      "name": "Shirley",
+      "state": "NY",
+      "city": "Shirley",
+      "postal": "11967",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "PN40",
+      "inventoryId": "PN40",
+      "name": "Riverhead",
+      "state": "NY",
+      "city": "Riverhead",
+      "postal": "11901",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "8ITM",
+      "inventoryId": "8ITM",
+      "name": "Cross County Shopping Center",
+      "state": "NY",
+      "city": "Yonkers",
+      "postal": "10704",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "AOC7",
+      "inventoryId": "AOC7",
+      "name": "Hackensack",
+      "state": "NJ",
+      "city": "Hackensack",
+      "postal": "07601",
       "status": "available",
       "reportedQuantity": 2.0
     },
@@ -562,6 +1143,26 @@
       "postal": "07505",
       "status": "available",
       "reportedQuantity": 2.0
+    },
+    {
+      "id": "EM79",
+      "inventoryId": "EM79",
+      "name": "Clifton Rt 3 Plaza",
+      "state": "NJ",
+      "city": "Clifton",
+      "postal": "07012",
+      "status": "available",
+      "reportedQuantity": 3.0
+    },
+    {
+      "id": "YA28",
+      "inventoryId": "YA28",
+      "name": "Crossgates Mall",
+      "state": "NY",
+      "city": "Albany",
+      "postal": "12203",
+      "status": "available",
+      "reportedQuantity": 4.0
     },
     {
       "id": "YA22",
@@ -594,14 +1195,24 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "YB24",
-      "inventoryId": "YB24",
-      "name": "Quaker Crossing",
+      "id": "YR22",
+      "inventoryId": "YR22",
+      "name": "Greece",
       "state": "NY",
-      "city": "Orchard Park",
-      "postal": "14127",
+      "city": "Greece",
+      "postal": "14626",
       "status": "available",
-      "reportedQuantity": 3.0
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "EM44",
+      "inventoryId": "EM44",
+      "name": "Bridgewater Commons Mall",
+      "state": "NJ",
+      "city": "Bridgewater",
+      "postal": "08807",
+      "status": "available",
+      "reportedQuantity": 2.0
     },
     {
       "id": "PB25",
@@ -612,10 +1223,30 @@
       "postal": "08096",
       "status": "available",
       "reportedQuantity": 2.0
+    },
+    {
+      "id": "PB04",
+      "inventoryId": "PB04",
+      "name": "Deptford Mall",
+      "state": "NJ",
+      "city": "Woodbury",
+      "postal": "08096",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
+      "id": "PB05",
+      "inventoryId": "PB05",
+      "name": "Consumer Square",
+      "state": "NJ",
+      "city": "Mays Landing",
+      "postal": "08330",
+      "status": "available",
+      "reportedQuantity": 2.0
     }
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-16T07:27:37.878414+00:00",
+  "lastSuccess": "2026-12-17T21:30:12.315442+00:00",
   "notifications": "not configured"
 }

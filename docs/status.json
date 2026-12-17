@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T17:39:30.124818+00:00",
+  "updated": "2026-12-17T21:30:11.672871+00:00",
   "product": "MK1E4LL/A",
-  "health": "partial",
+  "health": "ok",
   "message": "Apple regional pickup searches",
   "coverage": "Regional ZIP searches; complete NY/NJ coverage is not independently verified.",
   "searchesChecked": 16,
@@ -46,7 +46,7 @@
     {
       "id": "R140",
       "name": "Eastview",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R140",
       "state": "NY"
     },
@@ -81,7 +81,7 @@
     {
       "id": "R327",
       "name": "Manhasset",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R327",
       "state": "NY"
     },
@@ -95,7 +95,7 @@
     {
       "id": "R046",
       "name": "Nanuet",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R046",
       "state": "NY"
     },
@@ -109,7 +109,7 @@
     {
       "id": "R612",
       "name": "Queens Center",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R612",
       "state": "NY"
     },
@@ -179,7 +179,7 @@
     {
       "id": "R753",
       "name": "The Mall at Bay Plaza",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R753",
       "state": "NY"
     },
@@ -193,7 +193,7 @@
     {
       "id": "R013",
       "name": "Tice's Corner",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R013",
       "state": "NJ"
     },
@@ -214,7 +214,7 @@
     {
       "id": "R016",
       "name": "Walden Galleria",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R016",
       "state": "NY"
     },
@@ -228,7 +228,7 @@
     {
       "id": "R250",
       "name": "West 14th Street",
-      "status": "unknown",
+      "status": "available",
       "storeNumber": "R250",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-17T11:56:19.607808+00:00",
+  "lastSuccess": "2026-12-17T21:30:11.672871+00:00",
   "notifications": "not configured"
 }
