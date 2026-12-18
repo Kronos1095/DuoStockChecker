@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:30:12.315442+00:00",
+  "updated": "2026-12-18T00:56:35.811913+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -23,6 +23,16 @@
           "reportedQuantity": 2.0
         },
         {
+          "id": "EMB5",
+          "inventoryId": "EMB5",
+          "name": "200 E 86th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10028",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
           "id": "EMG9",
           "inventoryId": "EMG9",
           "name": "Fulton Street",
@@ -31,6 +41,16 @@
           "postal": "11201",
           "status": "available",
           "reportedQuantity": 3.0
+        },
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -97,6 +117,16 @@
           "postal": "11201",
           "status": "available",
           "reportedQuantity": 3.0
+        },
+        {
+          "id": "KQMI",
+          "inventoryId": "KQMI",
+          "name": "Flatbush",
+          "state": "NY",
+          "city": "Brooklyn",
+          "postal": "11226",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -104,6 +134,16 @@
       "zip": "10451",
       "status": "checked",
       "stores": [
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
         {
           "id": "EMR9",
           "inventoryId": "EMR9",
@@ -122,7 +162,17 @@
           "city": "Bronx",
           "postal": "10468",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB5",
+          "inventoryId": "EMB5",
+          "name": "200 E 86th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10028",
+          "status": "available",
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMS3",
@@ -161,6 +211,16 @@
           "reportedQuantity": 3.0
         },
         {
+          "id": "KQMI",
+          "inventoryId": "KQMI",
+          "name": "Flatbush",
+          "state": "NY",
+          "city": "Brooklyn",
+          "postal": "11226",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -185,6 +245,26 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB5",
+          "inventoryId": "EMB5",
+          "name": "200 E 86th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10028",
+          "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -201,6 +281,16 @@
           "postal": "11530",
           "status": "available",
           "reportedQuantity": 3.0
+        },
+        {
+          "id": "EM09",
+          "inventoryId": "EM09",
+          "name": "Carle Place",
+          "state": "NY",
+          "city": "Carle Place",
+          "postal": "11514",
+          "status": "available",
+          "reportedQuantity": 1.0
         },
         {
           "id": "IBXY",
@@ -247,6 +337,16 @@
           "postal": "11703",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "EM09",
+          "inventoryId": "EM09",
+          "name": "Carle Place",
+          "state": "NY",
+          "city": "Carle Place",
+          "postal": "11514",
+          "status": "available",
+          "reportedQuantity": 1.0
         },
         {
           "id": "LQN9",
@@ -302,7 +402,17 @@
           "city": "Riverhead",
           "postal": "11901",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EM09",
+          "inventoryId": "EM09",
+          "name": "Carle Place",
+          "state": "NY",
+          "city": "Carle Place",
+          "postal": "11514",
+          "status": "available",
+          "reportedQuantity": 1.0
         },
         {
           "id": "LQN9",
@@ -348,7 +458,7 @@
           "city": "Bronx",
           "postal": "10468",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMR9",
@@ -368,6 +478,16 @@
           "city": "Hackensack",
           "postal": "07601",
           "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
           "reportedQuantity": 2.0
         }
       ]
@@ -384,7 +504,7 @@
           "city": "Hackensack",
           "postal": "07601",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "8ITM",
@@ -404,7 +524,7 @@
           "city": "Paterson",
           "postal": "07505",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMP1",
@@ -414,7 +534,7 @@
           "city": "Bronx",
           "postal": "10468",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMR9",
@@ -590,7 +710,7 @@
           "city": "Hackensack",
           "postal": "07601",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM79",
@@ -620,6 +740,16 @@
           "city": "Paterson",
           "postal": "07505",
           "status": "available",
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
           "reportedQuantity": 2.0
         },
         {
@@ -630,7 +760,17 @@
           "city": "Bronx",
           "postal": "10468",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
+        },
+        {
+          "id": "EMB5",
+          "inventoryId": "EMB5",
+          "name": "200 E 86th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10028",
+          "status": "available",
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -646,7 +786,7 @@
           "city": "Paterson",
           "postal": "07505",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM79",
@@ -666,7 +806,7 @@
           "city": "Hackensack",
           "postal": "07601",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "K183",
@@ -697,6 +837,16 @@
           "postal": "07083",
           "status": "available",
           "reportedQuantity": 3.0
+        },
+        {
+          "id": "EMB4",
+          "inventoryId": "EMB4",
+          "name": "81 W 125th St",
+          "state": "NY",
+          "city": "New York",
+          "postal": "10027",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     },
@@ -712,7 +862,7 @@
           "city": "Paterson",
           "postal": "07505",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMV3",
@@ -782,7 +932,7 @@
           "city": "Hackensack",
           "postal": "07601",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -879,6 +1029,16 @@
       "status": "checked",
       "stores": [
         {
+          "id": "PB02",
+          "inventoryId": "PB02",
+          "name": "Cherry Hill",
+          "state": "NJ",
+          "city": "Cherry Hill",
+          "postal": "08002",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
+        {
           "id": "PB25",
           "inventoryId": "PB25",
           "name": "Deptford Center",
@@ -904,6 +1064,16 @@
       "zip": "08053",
       "status": "checked",
       "stores": [
+        {
+          "id": "PB02",
+          "inventoryId": "PB02",
+          "name": "Cherry Hill",
+          "state": "NJ",
+          "city": "Cherry Hill",
+          "postal": "08002",
+          "status": "available",
+          "reportedQuantity": 2.0
+        },
         {
           "id": "PB25",
           "inventoryId": "PB25",
@@ -938,7 +1108,7 @@
           "city": "Mays Landing",
           "postal": "08330",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "PB25",
@@ -959,6 +1129,16 @@
           "postal": "08096",
           "status": "available",
           "reportedQuantity": 2.0
+        },
+        {
+          "id": "PB02",
+          "inventoryId": "PB02",
+          "name": "Cherry Hill",
+          "state": "NJ",
+          "city": "Cherry Hill",
+          "postal": "08002",
+          "status": "available",
+          "reportedQuantity": 2.0
         }
       ]
     }
@@ -975,6 +1155,16 @@
       "reportedQuantity": 2.0
     },
     {
+      "id": "EMB5",
+      "inventoryId": "EMB5",
+      "name": "200 E 86th St",
+      "state": "NY",
+      "city": "New York",
+      "postal": "10028",
+      "status": "available",
+      "reportedQuantity": 1.0
+    },
+    {
       "id": "EMG9",
       "inventoryId": "EMG9",
       "name": "Fulton Street",
@@ -983,6 +1173,16 @@
       "postal": "11201",
       "status": "available",
       "reportedQuantity": 3.0
+    },
+    {
+      "id": "EMB4",
+      "inventoryId": "EMB4",
+      "name": "81 W 125th St",
+      "state": "NY",
+      "city": "New York",
+      "postal": "10027",
+      "status": "available",
+      "reportedQuantity": 2.0
     },
     {
       "id": "EM58",
@@ -1025,6 +1225,16 @@
       "reportedQuantity": 3.0
     },
     {
+      "id": "KQMI",
+      "inventoryId": "KQMI",
+      "name": "Flatbush",
+      "state": "NY",
+      "city": "Brooklyn",
+      "postal": "11226",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
       "id": "EMR9",
       "inventoryId": "EMR9",
       "name": "Washington Heights",
@@ -1042,7 +1252,7 @@
       "city": "Bronx",
       "postal": "10468",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EMS3",
@@ -1073,6 +1283,16 @@
       "postal": "11530",
       "status": "available",
       "reportedQuantity": 3.0
+    },
+    {
+      "id": "EM09",
+      "inventoryId": "EM09",
+      "name": "Carle Place",
+      "state": "NY",
+      "city": "Carle Place",
+      "postal": "11514",
+      "status": "available",
+      "reportedQuantity": 1.0
     },
     {
       "id": "IBXY",
@@ -1112,7 +1332,7 @@
       "city": "Riverhead",
       "postal": "11901",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "8ITM",
@@ -1132,7 +1352,7 @@
       "city": "Hackensack",
       "postal": "07601",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EMV9",
@@ -1142,7 +1362,7 @@
       "city": "Paterson",
       "postal": "07505",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EM79",
@@ -1215,6 +1435,16 @@
       "reportedQuantity": 2.0
     },
     {
+      "id": "PB02",
+      "inventoryId": "PB02",
+      "name": "Cherry Hill",
+      "state": "NJ",
+      "city": "Cherry Hill",
+      "postal": "08002",
+      "status": "available",
+      "reportedQuantity": 2.0
+    },
+    {
       "id": "PB25",
       "inventoryId": "PB25",
       "name": "Deptford Center",
@@ -1242,11 +1472,11 @@
       "city": "Mays Landing",
       "postal": "08330",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     }
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-17T21:30:12.315442+00:00",
+  "lastSuccess": "2026-12-18T00:56:35.811913+00:00",
   "notifications": "not configured"
 }
