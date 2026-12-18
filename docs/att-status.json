@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:58:35.561814+00:00",
+  "updated": "2026-12-18T21:43:53.042533+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -21,26 +21,6 @@
           "postal": "07310",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "EMG9",
-          "inventoryId": "EMG9",
-          "name": "Fulton Street",
-          "state": "NY",
-          "city": "Brooklyn",
-          "postal": "11201",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
-        {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -97,16 +77,6 @@
           "postal": "07310",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "EMG9",
-          "inventoryId": "EMG9",
-          "name": "Fulton Street",
-          "state": "NY",
-          "city": "Brooklyn",
-          "postal": "11201",
-          "status": "available",
-          "reportedQuantity": 3.0
         }
       ]
     },
@@ -115,32 +85,12 @@
       "status": "checked",
       "stores": [
         {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMR9",
           "inventoryId": "EMR9",
           "name": "Washington Heights",
           "state": "NY",
           "city": "New York",
           "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "EMP1",
-          "inventoryId": "EMP1",
-          "name": "16 E Fordham",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10468",
           "status": "available",
           "reportedQuantity": 1.0
         },
@@ -153,16 +103,6 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EM13",
-          "inventoryId": "EM13",
-          "name": "Bay Plaza",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10475",
-          "status": "available",
-          "reportedQuantity": 3.0
         }
       ]
     },
@@ -170,16 +110,6 @@
       "zip": "11201",
       "status": "checked",
       "stores": [
-        {
-          "id": "EMG9",
-          "inventoryId": "EMG9",
-          "name": "Fulton Street",
-          "state": "NY",
-          "city": "Brooklyn",
-          "postal": "11201",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
         {
           "id": "EM86",
           "inventoryId": "EM86",
@@ -205,16 +135,6 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -231,16 +151,6 @@
           "postal": "11530",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "EM09",
-          "inventoryId": "EM09",
-          "name": "Carle Place",
-          "state": "NY",
-          "city": "Carle Place",
-          "postal": "11514",
-          "status": "available",
-          "reportedQuantity": 1.0
         },
         {
           "id": "IBXY",
@@ -261,16 +171,6 @@
           "postal": "11368",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EM13",
-          "inventoryId": "EM13",
-          "name": "Bay Plaza",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10475",
-          "status": "available",
-          "reportedQuantity": 3.0
         }
       ]
     },
@@ -285,16 +185,6 @@
           "state": "NY",
           "city": "North Babylon",
           "postal": "11703",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "EM09",
-          "inventoryId": "EM09",
-          "name": "Carle Place",
-          "state": "NY",
-          "city": "Carle Place",
-          "postal": "11514",
           "status": "available",
           "reportedQuantity": 1.0
         },
@@ -332,7 +222,7 @@
           "city": "North Babylon",
           "postal": "11703",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMK7",
@@ -355,16 +245,6 @@
           "reportedQuantity": 1.0
         },
         {
-          "id": "EM09",
-          "inventoryId": "EM09",
-          "name": "Carle Place",
-          "state": "NY",
-          "city": "Carle Place",
-          "postal": "11514",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "LQN9",
           "inventoryId": "LQN9",
           "name": "Garden City",
@@ -381,62 +261,12 @@
       "status": "checked",
       "stores": [
         {
-          "id": "8ITM",
-          "inventoryId": "8ITM",
-          "name": "Cross County Shopping Center",
-          "state": "NY",
-          "city": "Yonkers",
-          "postal": "10704",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EM13",
-          "inventoryId": "EM13",
-          "name": "Bay Plaza",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10475",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
-        {
-          "id": "EMP1",
-          "inventoryId": "EMP1",
-          "name": "16 E Fordham",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10468",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMR9",
           "inventoryId": "EMR9",
           "name": "Washington Heights",
           "state": "NY",
           "city": "New York",
           "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "AOC7",
-          "inventoryId": "AOC7",
-          "name": "Hackensack",
-          "state": "NJ",
-          "city": "Hackensack",
-          "postal": "07601",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
           "status": "available",
           "reportedQuantity": 1.0
         }
@@ -447,46 +277,6 @@
       "status": "checked",
       "stores": [
         {
-          "id": "AOC7",
-          "inventoryId": "AOC7",
-          "name": "Hackensack",
-          "state": "NJ",
-          "city": "Hackensack",
-          "postal": "07601",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "8ITM",
-          "inventoryId": "8ITM",
-          "name": "Cross County Shopping Center",
-          "state": "NY",
-          "city": "Yonkers",
-          "postal": "10704",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMV9",
-          "inventoryId": "EMV9",
-          "name": "Center City Mall",
-          "state": "NJ",
-          "city": "Paterson",
-          "postal": "07505",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMP1",
-          "inventoryId": "EMP1",
-          "name": "16 E Fordham",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10468",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMR9",
           "inventoryId": "EMR9",
           "name": "Washington Heights",
@@ -494,17 +284,7 @@
           "city": "New York",
           "postal": "10033",
           "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "EM13",
-          "inventoryId": "EM13",
-          "name": "Bay Plaza",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10475",
-          "status": "available",
-          "reportedQuantity": 3.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM79",
@@ -562,19 +342,9 @@
     },
     {
       "zip": "14225",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "YB27",
-          "inventoryId": "YB27",
-          "name": "Tonawanda",
-          "state": "NY",
-          "city": "Tonawanda",
-          "postal": "14150",
-          "status": "available",
-          "reportedQuantity": 2.0
-        }
-      ]
+      "status": "unavailable",
+      "message": "AT&T reports items out of stock for this ZIP search.",
+      "stores": []
     },
     {
       "zip": "14564",
@@ -643,16 +413,6 @@
       "status": "checked",
       "stores": [
         {
-          "id": "AOC7",
-          "inventoryId": "AOC7",
-          "name": "Hackensack",
-          "state": "NJ",
-          "city": "Hackensack",
-          "postal": "07601",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EM79",
           "inventoryId": "EM79",
           "name": "Clifton Rt 3 Plaza",
@@ -670,36 +430,6 @@
           "city": "New York",
           "postal": "10033",
           "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "EMV9",
-          "inventoryId": "EMV9",
-          "name": "Center City Mall",
-          "state": "NJ",
-          "city": "Paterson",
-          "postal": "07505",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMP1",
-          "inventoryId": "EMP1",
-          "name": "16 E Fordham",
-          "state": "NY",
-          "city": "Bronx",
-          "postal": "10468",
-          "status": "available",
           "reportedQuantity": 1.0
         }
       ]
@@ -709,16 +439,6 @@
       "status": "checked",
       "stores": [
         {
-          "id": "EMV9",
-          "inventoryId": "EMV9",
-          "name": "Center City Mall",
-          "state": "NJ",
-          "city": "Paterson",
-          "postal": "07505",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EM79",
           "inventoryId": "EM79",
           "name": "Clifton Rt 3 Plaza",
@@ -727,16 +447,6 @@
           "postal": "07012",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "AOC7",
-          "inventoryId": "AOC7",
-          "name": "Hackensack",
-          "state": "NJ",
-          "city": "Hackensack",
-          "postal": "07601",
-          "status": "available",
-          "reportedQuantity": 1.0
         },
         {
           "id": "K183",
@@ -756,7 +466,7 @@
           "city": "New York",
           "postal": "10033",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMV3",
@@ -767,16 +477,6 @@
           "postal": "07083",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "EMB4",
-          "inventoryId": "EMB4",
-          "name": "81 W 125th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10027",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -784,16 +484,6 @@
       "zip": "07866",
       "status": "checked",
       "stores": [
-        {
-          "id": "EMV9",
-          "inventoryId": "EMV9",
-          "name": "Center City Mall",
-          "state": "NJ",
-          "city": "Paterson",
-          "postal": "07505",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
         {
           "id": "EMV3",
           "inventoryId": "EMV3",
@@ -853,16 +543,6 @@
           "postal": "07201",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "AOC7",
-          "inventoryId": "AOC7",
-          "name": "Hackensack",
-          "state": "NJ",
-          "city": "Hackensack",
-          "postal": "07601",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -1075,26 +755,6 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "EMG9",
-      "inventoryId": "EMG9",
-      "name": "Fulton Street",
-      "state": "NY",
-      "city": "Brooklyn",
-      "postal": "11201",
-      "status": "available",
-      "reportedQuantity": 3.0
-    },
-    {
-      "id": "EMB4",
-      "inventoryId": "EMB4",
-      "name": "81 W 125th St",
-      "state": "NY",
-      "city": "New York",
-      "postal": "10027",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
       "id": "EM58",
       "inventoryId": "EM58",
       "name": "Jersey Gardens Mall",
@@ -1142,16 +802,6 @@
       "city": "New York",
       "postal": "10033",
       "status": "available",
-      "reportedQuantity": 2.0
-    },
-    {
-      "id": "EMP1",
-      "inventoryId": "EMP1",
-      "name": "16 E Fordham",
-      "state": "NY",
-      "city": "Bronx",
-      "postal": "10468",
-      "status": "available",
       "reportedQuantity": 1.0
     },
     {
@@ -1165,16 +815,6 @@
       "reportedQuantity": 1.0
     },
     {
-      "id": "EM13",
-      "inventoryId": "EM13",
-      "name": "Bay Plaza",
-      "state": "NY",
-      "city": "Bronx",
-      "postal": "10475",
-      "status": "available",
-      "reportedQuantity": 3.0
-    },
-    {
       "id": "LQN9",
       "inventoryId": "LQN9",
       "name": "Garden City",
@@ -1183,16 +823,6 @@
       "postal": "11530",
       "status": "available",
       "reportedQuantity": 3.0
-    },
-    {
-      "id": "EM09",
-      "inventoryId": "EM09",
-      "name": "Carle Place",
-      "state": "NY",
-      "city": "Carle Place",
-      "postal": "11514",
-      "status": "available",
-      "reportedQuantity": 1.0
     },
     {
       "id": "IBXY",
@@ -1212,7 +842,7 @@
       "city": "North Babylon",
       "postal": "11703",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EMK7",
@@ -1231,36 +861,6 @@
       "state": "NY",
       "city": "Riverhead",
       "postal": "11901",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "8ITM",
-      "inventoryId": "8ITM",
-      "name": "Cross County Shopping Center",
-      "state": "NY",
-      "city": "Yonkers",
-      "postal": "10704",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "AOC7",
-      "inventoryId": "AOC7",
-      "name": "Hackensack",
-      "state": "NJ",
-      "city": "Hackensack",
-      "postal": "07601",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "EMV9",
-      "inventoryId": "EMV9",
-      "name": "Center City Mall",
-      "state": "NJ",
-      "city": "Paterson",
-      "postal": "07505",
       "status": "available",
       "reportedQuantity": 1.0
     },
@@ -1305,16 +905,6 @@
       "reportedQuantity": 4.0
     },
     {
-      "id": "YB27",
-      "inventoryId": "YB27",
-      "name": "Tonawanda",
-      "state": "NY",
-      "city": "Tonawanda",
-      "postal": "14150",
-      "status": "available",
-      "reportedQuantity": 2.0
-    },
-    {
       "id": "EM44",
       "inventoryId": "EM44",
       "name": "Bridgewater Commons Mall",
@@ -1357,6 +947,6 @@
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-18T17:58:35.561814+00:00",
+  "lastSuccess": "2026-12-18T21:43:53.042533+00:00",
   "notifications": "not configured"
 }
