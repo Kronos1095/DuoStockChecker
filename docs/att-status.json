@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:56:29.813924+00:00",
+  "updated": "2026-12-18T17:58:35.561814+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -23,16 +23,6 @@
           "reportedQuantity": 2.0
         },
         {
-          "id": "EMB5",
-          "inventoryId": "EMB5",
-          "name": "200 E 86th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10028",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMG9",
           "inventoryId": "EMG9",
           "name": "Fulton Street",
@@ -50,7 +40,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -117,16 +107,6 @@
           "postal": "11201",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "KQMI",
-          "inventoryId": "KQMI",
-          "name": "Flatbush",
-          "state": "NY",
-          "city": "Brooklyn",
-          "postal": "11226",
-          "status": "available",
-          "reportedQuantity": 2.0
         }
       ]
     },
@@ -142,7 +122,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMR9",
@@ -161,16 +141,6 @@
           "state": "NY",
           "city": "Bronx",
           "postal": "10468",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMB5",
-          "inventoryId": "EMB5",
-          "name": "200 E 86th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10028",
           "status": "available",
           "reportedQuantity": 1.0
         },
@@ -211,16 +181,6 @@
           "reportedQuantity": 3.0
         },
         {
-          "id": "KQMI",
-          "inventoryId": "KQMI",
-          "name": "Flatbush",
-          "state": "NY",
-          "city": "Brooklyn",
-          "postal": "11226",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -247,16 +207,6 @@
           "reportedQuantity": 1.0
         },
         {
-          "id": "EMB5",
-          "inventoryId": "EMB5",
-          "name": "200 E 86th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10028",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMB4",
           "inventoryId": "EMB4",
           "name": "81 W 125th St",
@@ -264,7 +214,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -438,7 +388,7 @@
           "city": "Yonkers",
           "postal": "10704",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM13",
@@ -488,7 +438,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -514,7 +464,7 @@
           "city": "Yonkers",
           "postal": "10704",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMV9",
@@ -580,7 +530,7 @@
           "city": "Albany",
           "postal": "12203",
           "status": "available",
-          "reportedQuantity": 4.0
+          "reportedQuantity": 3.0
         },
         {
           "id": "YA22",
@@ -628,19 +578,9 @@
     },
     {
       "zip": "14564",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "YR22",
-          "inventoryId": "YR22",
-          "name": "Greece",
-          "state": "NY",
-          "city": "Greece",
-          "postal": "14626",
-          "status": "available",
-          "reportedQuantity": 2.0
-        }
-      ]
+      "status": "unavailable",
+      "message": "AT&T reports items out of stock for this ZIP search.",
+      "stores": []
     },
     {
       "zip": "07001",
@@ -750,7 +690,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMP1",
@@ -759,16 +699,6 @@
           "state": "NY",
           "city": "Bronx",
           "postal": "10468",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMB5",
-          "inventoryId": "EMB5",
-          "name": "200 E 86th St",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10028",
           "status": "available",
           "reportedQuantity": 1.0
         }
@@ -846,7 +776,7 @@
           "city": "New York",
           "postal": "10027",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -902,7 +832,7 @@
           "city": "Bridgewater",
           "postal": "08807",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM81",
@@ -948,7 +878,7 @@
           "city": "Bridgewater",
           "postal": "08807",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EMV3",
@@ -1020,7 +950,7 @@
           "city": "Bridgewater",
           "postal": "08807",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -1056,7 +986,7 @@
           "city": "Woodbury",
           "postal": "08096",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -1092,7 +1022,7 @@
           "city": "Woodbury",
           "postal": "08096",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -1100,16 +1030,6 @@
       "zip": "08401",
       "status": "checked",
       "stores": [
-        {
-          "id": "PB05",
-          "inventoryId": "PB05",
-          "name": "Consumer Square",
-          "state": "NJ",
-          "city": "Mays Landing",
-          "postal": "08330",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
         {
           "id": "PB25",
           "inventoryId": "PB25",
@@ -1128,7 +1048,7 @@
           "city": "Woodbury",
           "postal": "08096",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "PB02",
@@ -1155,16 +1075,6 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "EMB5",
-      "inventoryId": "EMB5",
-      "name": "200 E 86th St",
-      "state": "NY",
-      "city": "New York",
-      "postal": "10028",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
       "id": "EMG9",
       "inventoryId": "EMG9",
       "name": "Fulton Street",
@@ -1182,7 +1092,7 @@
       "city": "New York",
       "postal": "10027",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EM58",
@@ -1223,16 +1133,6 @@
       "postal": "07083",
       "status": "available",
       "reportedQuantity": 3.0
-    },
-    {
-      "id": "KQMI",
-      "inventoryId": "KQMI",
-      "name": "Flatbush",
-      "state": "NY",
-      "city": "Brooklyn",
-      "postal": "11226",
-      "status": "available",
-      "reportedQuantity": 2.0
     },
     {
       "id": "EMR9",
@@ -1342,7 +1242,7 @@
       "city": "Yonkers",
       "postal": "10704",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "AOC7",
@@ -1382,7 +1282,7 @@
       "city": "Albany",
       "postal": "12203",
       "status": "available",
-      "reportedQuantity": 4.0
+      "reportedQuantity": 3.0
     },
     {
       "id": "YA22",
@@ -1415,16 +1315,6 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "YR22",
-      "inventoryId": "YR22",
-      "name": "Greece",
-      "state": "NY",
-      "city": "Greece",
-      "postal": "14626",
-      "status": "available",
-      "reportedQuantity": 2.0
-    },
-    {
       "id": "EM44",
       "inventoryId": "EM44",
       "name": "Bridgewater Commons Mall",
@@ -1432,7 +1322,7 @@
       "city": "Bridgewater",
       "postal": "08807",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "PB02",
@@ -1462,21 +1352,11 @@
       "city": "Woodbury",
       "postal": "08096",
       "status": "available",
-      "reportedQuantity": 2.0
-    },
-    {
-      "id": "PB05",
-      "inventoryId": "PB05",
-      "name": "Consumer Square",
-      "state": "NJ",
-      "city": "Mays Landing",
-      "postal": "08330",
-      "status": "available",
       "reportedQuantity": 1.0
     }
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-18T12:56:29.813924+00:00",
+  "lastSuccess": "2026-12-18T17:58:35.561814+00:00",
   "notifications": "not configured"
 }

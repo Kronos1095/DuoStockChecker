@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:56:28.719318+00:00",
+  "updated": "2026-12-18T17:58:34.903071+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -186,7 +186,7 @@
     {
       "id": "R061",
       "name": "The Westchester",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R061",
       "state": "NY"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-18T12:56:28.719318+00:00",
+  "lastSuccess": "2026-12-18T17:58:34.903071+00:00",
   "notifications": "not configured"
 }
