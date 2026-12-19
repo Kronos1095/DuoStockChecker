@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:51:14.784821+00:00",
+  "updated": "2026-12-19T19:22:35.820128+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -62,19 +62,9 @@
     },
     {
       "zip": "10451",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "EMR9",
-          "inventoryId": "EMR9",
-          "name": "Washington Heights",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 1.0
-        }
-      ]
+      "status": "unavailable",
+      "message": "AT&T reports items out of stock for this ZIP search.",
+      "stores": []
     },
     {
       "zip": "11201",
@@ -198,34 +188,14 @@
     },
     {
       "zip": "10601",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "EMR9",
-          "inventoryId": "EMR9",
-          "name": "Washington Heights",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 1.0
-        }
-      ]
+      "status": "unavailable",
+      "message": "AT&T reports items out of stock for this ZIP search.",
+      "stores": []
     },
     {
       "zip": "10954",
       "status": "checked",
       "stores": [
-        {
-          "id": "EMR9",
-          "inventoryId": "EMR9",
-          "name": "Washington Heights",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
         {
           "id": "EM79",
           "inventoryId": "EM79",
@@ -250,7 +220,7 @@
           "city": "Albany",
           "postal": "12203",
           "status": "available",
-          "reportedQuantity": 3.0
+          "reportedQuantity": 2.0
         },
         {
           "id": "YA22",
@@ -260,7 +230,7 @@
           "city": "Queensbury",
           "postal": "12804",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "YA27",
@@ -341,16 +311,6 @@
           "postal": "07012",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "EMR9",
-          "inventoryId": "EMR9",
-          "name": "Washington Heights",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -367,16 +327,6 @@
           "postal": "07012",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "EMR9",
-          "inventoryId": "EMR9",
-          "name": "Washington Heights",
-          "state": "NY",
-          "city": "New York",
-          "postal": "10033",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -605,16 +555,6 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "EMR9",
-      "inventoryId": "EMR9",
-      "name": "Washington Heights",
-      "state": "NY",
-      "city": "New York",
-      "postal": "10033",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
       "id": "LQN9",
       "inventoryId": "LQN9",
       "name": "Garden City",
@@ -672,7 +612,7 @@
       "city": "Albany",
       "postal": "12203",
       "status": "available",
-      "reportedQuantity": 3.0
+      "reportedQuantity": 2.0
     },
     {
       "id": "YA22",
@@ -682,7 +622,7 @@
       "city": "Queensbury",
       "postal": "12804",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "YA27",
@@ -727,6 +667,6 @@
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-19T15:51:14.784821+00:00",
+  "lastSuccess": "2026-12-19T19:22:35.820128+00:00",
   "notifications": "not configured"
 }
