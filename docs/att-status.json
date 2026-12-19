@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T19:22:35.820128+00:00",
+  "updated": "2026-12-19T22:23:25.337287+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
-  "health": "ok",
+  "health": "partial",
   "coverage": "ZIP searches only; complete NY/NJ store coverage is not verified.",
-  "searchesChecked": 24,
+  "searchesChecked": 23,
   "searchesTotal": 24,
   "searches": [
     {
@@ -36,7 +36,7 @@
           "city": "Elizabeth",
           "postal": "07201",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM81",
@@ -110,7 +110,7 @@
           "city": "Valley Stream",
           "postal": "11581",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -146,7 +146,7 @@
           "city": "Valley Stream",
           "postal": "11581",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -161,16 +161,6 @@
           "state": "NY",
           "city": "North Babylon",
           "postal": "11703",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "PN40",
-          "inventoryId": "PN40",
-          "name": "Riverhead",
-          "state": "NY",
-          "city": "Riverhead",
-          "postal": "11901",
           "status": "available",
           "reportedQuantity": 1.0
         },
@@ -284,7 +274,7 @@
           "city": "Elizabeth",
           "postal": "07201",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM86",
@@ -345,16 +335,6 @@
           "reportedQuantity": 3.0
         },
         {
-          "id": "EM44",
-          "inventoryId": "EM44",
-          "name": "Bridgewater Commons Mall",
-          "state": "NJ",
-          "city": "Bridgewater",
-          "postal": "08807",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EM81",
           "inventoryId": "EM81",
           "name": "Linden Aviation Plaza",
@@ -372,7 +352,7 @@
           "city": "Elizabeth",
           "postal": "07201",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -381,16 +361,6 @@
       "status": "checked",
       "stores": [
         {
-          "id": "EM44",
-          "inventoryId": "EM44",
-          "name": "Bridgewater Commons Mall",
-          "state": "NJ",
-          "city": "Bridgewater",
-          "postal": "08807",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EM81",
           "inventoryId": "EM81",
           "name": "Linden Aviation Plaza",
@@ -408,7 +378,7 @@
           "city": "Elizabeth",
           "postal": "07201",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -430,19 +400,8 @@
     },
     {
       "zip": "08648",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "EM44",
-          "inventoryId": "EM44",
-          "name": "Bridgewater Commons Mall",
-          "state": "NJ",
-          "city": "Bridgewater",
-          "postal": "08807",
-          "status": "available",
-          "reportedQuantity": 1.0
-        }
-      ]
+      "status": "unknown",
+      "stores": []
     },
     {
       "zip": "08002",
@@ -542,7 +501,7 @@
       "city": "Elizabeth",
       "postal": "07201",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EM81",
@@ -572,7 +531,7 @@
       "city": "Valley Stream",
       "postal": "11581",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EMF8",
@@ -581,16 +540,6 @@
       "state": "NY",
       "city": "North Babylon",
       "postal": "11703",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "PN40",
-      "inventoryId": "PN40",
-      "name": "Riverhead",
-      "state": "NY",
-      "city": "Riverhead",
-      "postal": "11901",
       "status": "available",
       "reportedQuantity": 1.0
     },
@@ -633,16 +582,6 @@
       "postal": "12401",
       "status": "available",
       "reportedQuantity": 4.0
-    },
-    {
-      "id": "EM44",
-      "inventoryId": "EM44",
-      "name": "Bridgewater Commons Mall",
-      "state": "NJ",
-      "city": "Bridgewater",
-      "postal": "08807",
-      "status": "available",
-      "reportedQuantity": 1.0
     },
     {
       "id": "PB02",
