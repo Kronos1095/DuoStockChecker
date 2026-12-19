@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:43:53.042533+00:00",
+  "updated": "2026-12-19T00:54:15.825159+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -49,26 +49,6 @@
           "reportedQuantity": 2.0
         },
         {
-          "id": "K183",
-          "inventoryId": "K183",
-          "name": "Newark",
-          "state": "NJ",
-          "city": "Newark",
-          "postal": "07105",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMV3",
-          "inventoryId": "EMV3",
-          "name": "Union Rt 22",
-          "state": "NJ",
-          "city": "Union",
-          "postal": "07083",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
-        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -93,16 +73,6 @@
           "postal": "10033",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMS3",
-          "inventoryId": "EMS3",
-          "name": "Junction Boulevard",
-          "state": "NY",
-          "city": "Corona",
-          "postal": "11368",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -124,19 +94,9 @@
     },
     {
       "zip": "11373",
-      "status": "checked",
-      "stores": [
-        {
-          "id": "EMS3",
-          "inventoryId": "EMS3",
-          "name": "Junction Boulevard",
-          "state": "NY",
-          "city": "Corona",
-          "postal": "11368",
-          "status": "available",
-          "reportedQuantity": 1.0
-        }
-      ]
+      "status": "unavailable",
+      "message": "AT&T reports items out of stock for this ZIP search.",
+      "stores": []
     },
     {
       "zip": "11530",
@@ -161,16 +121,6 @@
           "postal": "11581",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "EMS3",
-          "inventoryId": "EMS3",
-          "name": "Junction Boulevard",
-          "state": "NY",
-          "city": "Corona",
-          "postal": "11368",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -223,16 +173,6 @@
           "postal": "11703",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMK7",
-          "inventoryId": "EMK7",
-          "name": "Shirley",
-          "state": "NY",
-          "city": "Shirley",
-          "postal": "11967",
-          "status": "available",
-          "reportedQuantity": 2.0
         },
         {
           "id": "PN40",
@@ -377,26 +317,6 @@
           "reportedQuantity": 2.0
         },
         {
-          "id": "EMV3",
-          "inventoryId": "EMV3",
-          "name": "Union Rt 22",
-          "state": "NJ",
-          "city": "Union",
-          "postal": "07083",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
-        {
-          "id": "K183",
-          "inventoryId": "K183",
-          "name": "Newark",
-          "state": "NJ",
-          "city": "Newark",
-          "postal": "07105",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EM86",
           "inventoryId": "EM86",
           "name": "Newport Centre Mall",
@@ -449,16 +369,6 @@
           "reportedQuantity": 3.0
         },
         {
-          "id": "K183",
-          "inventoryId": "K183",
-          "name": "Newark",
-          "state": "NJ",
-          "city": "Newark",
-          "postal": "07105",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "EMR9",
           "inventoryId": "EMR9",
           "name": "Washington Heights",
@@ -467,16 +377,6 @@
           "postal": "10033",
           "status": "available",
           "reportedQuantity": 1.0
-        },
-        {
-          "id": "EMV3",
-          "inventoryId": "EMV3",
-          "name": "Union Rt 22",
-          "state": "NJ",
-          "city": "Union",
-          "postal": "07083",
-          "status": "available",
-          "reportedQuantity": 3.0
         }
       ]
     },
@@ -484,16 +384,6 @@
       "zip": "07866",
       "status": "checked",
       "stores": [
-        {
-          "id": "EMV3",
-          "inventoryId": "EMV3",
-          "name": "Union Rt 22",
-          "state": "NJ",
-          "city": "Union",
-          "postal": "07083",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
         {
           "id": "EM79",
           "inventoryId": "EM79",
@@ -503,16 +393,6 @@
           "postal": "07012",
           "status": "available",
           "reportedQuantity": 3.0
-        },
-        {
-          "id": "K183",
-          "inventoryId": "K183",
-          "name": "Newark",
-          "state": "NJ",
-          "city": "Newark",
-          "postal": "07105",
-          "status": "available",
-          "reportedQuantity": 1.0
         },
         {
           "id": "EM44",
@@ -561,16 +441,6 @@
           "reportedQuantity": 1.0
         },
         {
-          "id": "EMV3",
-          "inventoryId": "EMV3",
-          "name": "Union Rt 22",
-          "state": "NJ",
-          "city": "Union",
-          "postal": "07083",
-          "status": "available",
-          "reportedQuantity": 3.0
-        },
-        {
           "id": "EM81",
           "inventoryId": "EM81",
           "name": "Linden Aviation Plaza",
@@ -589,16 +459,6 @@
           "postal": "07201",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "K183",
-          "inventoryId": "K183",
-          "name": "Newark",
-          "state": "NJ",
-          "city": "Newark",
-          "postal": "07105",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -656,16 +516,6 @@
           "city": "Deptford",
           "postal": "08096",
           "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "PB04",
-          "inventoryId": "PB04",
-          "name": "Deptford Mall",
-          "state": "NJ",
-          "city": "Woodbury",
-          "postal": "08096",
-          "status": "available",
           "reportedQuantity": 1.0
         }
       ]
@@ -692,16 +542,6 @@
           "city": "Deptford",
           "postal": "08096",
           "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "PB04",
-          "inventoryId": "PB04",
-          "name": "Deptford Mall",
-          "state": "NJ",
-          "city": "Woodbury",
-          "postal": "08096",
-          "status": "available",
           "reportedQuantity": 1.0
         }
       ]
@@ -716,16 +556,6 @@
           "name": "Deptford Center",
           "state": "NJ",
           "city": "Deptford",
-          "postal": "08096",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
-        {
-          "id": "PB04",
-          "inventoryId": "PB04",
-          "name": "Deptford Mall",
-          "state": "NJ",
-          "city": "Woodbury",
           "postal": "08096",
           "status": "available",
           "reportedQuantity": 1.0
@@ -775,42 +605,12 @@
       "reportedQuantity": 2.0
     },
     {
-      "id": "K183",
-      "inventoryId": "K183",
-      "name": "Newark",
-      "state": "NJ",
-      "city": "Newark",
-      "postal": "07105",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "EMV3",
-      "inventoryId": "EMV3",
-      "name": "Union Rt 22",
-      "state": "NJ",
-      "city": "Union",
-      "postal": "07083",
-      "status": "available",
-      "reportedQuantity": 3.0
-    },
-    {
       "id": "EMR9",
       "inventoryId": "EMR9",
       "name": "Washington Heights",
       "state": "NY",
       "city": "New York",
       "postal": "10033",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
-      "id": "EMS3",
-      "inventoryId": "EMS3",
-      "name": "Junction Boulevard",
-      "state": "NY",
-      "city": "Corona",
-      "postal": "11368",
       "status": "available",
       "reportedQuantity": 1.0
     },
@@ -843,16 +643,6 @@
       "postal": "11703",
       "status": "available",
       "reportedQuantity": 1.0
-    },
-    {
-      "id": "EMK7",
-      "inventoryId": "EMK7",
-      "name": "Shirley",
-      "state": "NY",
-      "city": "Shirley",
-      "postal": "11967",
-      "status": "available",
-      "reportedQuantity": 2.0
     },
     {
       "id": "PN40",
@@ -932,21 +722,11 @@
       "city": "Deptford",
       "postal": "08096",
       "status": "available",
-      "reportedQuantity": 2.0
-    },
-    {
-      "id": "PB04",
-      "inventoryId": "PB04",
-      "name": "Deptford Mall",
-      "state": "NJ",
-      "city": "Woodbury",
-      "postal": "08096",
-      "status": "available",
       "reportedQuantity": 1.0
     }
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-18T21:43:53.042533+00:00",
+  "lastSuccess": "2026-12-19T00:54:15.825159+00:00",
   "notifications": "not configured"
 }
