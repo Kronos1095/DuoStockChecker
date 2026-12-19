@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:51:57.247708+00:00",
+  "updated": "2026-12-19T11:05:39.982287+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -727,6 +727,6 @@
   ],
   "product": "sku57765v2",
   "message": "AT&T ZIP-level pickup searches",
-  "lastSuccess": "2026-12-19T05:51:57.247708+00:00",
+  "lastSuccess": "2026-12-19T11:05:39.982287+00:00",
   "notifications": "not configured"
 }
