@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:23:19.852060+00:00",
+  "updated": "2026-12-20T12:42:39.949533+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -202,16 +202,6 @@
       "zip": "12203",
       "status": "checked",
       "stores": [
-        {
-          "id": "YA28",
-          "inventoryId": "YA28",
-          "name": "Crossgates Mall",
-          "state": "NY",
-          "city": "Albany",
-          "postal": "12203",
-          "status": "available",
-          "reportedQuantity": 2.0
-        },
         {
           "id": "YA22",
           "inventoryId": "YA22",
@@ -552,16 +542,6 @@
       "postal": "07012",
       "status": "available",
       "reportedQuantity": 3.0
-    },
-    {
-      "id": "YA28",
-      "inventoryId": "YA28",
-      "name": "Crossgates Mall",
-      "state": "NY",
-      "city": "Albany",
-      "postal": "12203",
-      "status": "available",
-      "reportedQuantity": 2.0
     },
     {
       "id": "YA22",
