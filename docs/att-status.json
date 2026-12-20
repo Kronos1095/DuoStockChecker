@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:39:42.854063+00:00",
+  "updated": "2026-12-20T23:51:01.955386+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -20,7 +20,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -56,7 +56,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -78,7 +78,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -119,16 +119,6 @@
       "status": "checked",
       "stores": [
         {
-          "id": "EMF8",
-          "inventoryId": "EMF8",
-          "name": "Deer Park",
-          "state": "NY",
-          "city": "North Babylon",
-          "postal": "11703",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
-        {
           "id": "LQN9",
           "inventoryId": "LQN9",
           "name": "Garden City",
@@ -154,16 +144,6 @@
       "zip": "11755",
       "status": "checked",
       "stores": [
-        {
-          "id": "EMF8",
-          "inventoryId": "EMF8",
-          "name": "Deer Park",
-          "state": "NY",
-          "city": "North Babylon",
-          "postal": "11703",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
         {
           "id": "LQN9",
           "inventoryId": "LQN9",
@@ -274,7 +254,7 @@
           "city": "Jersey City",
           "postal": "07310",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -406,16 +386,6 @@
           "postal": "08002",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "PB25",
-          "inventoryId": "PB25",
-          "name": "Deptford Center",
-          "state": "NJ",
-          "city": "Deptford",
-          "postal": "08096",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -432,16 +402,6 @@
           "postal": "08002",
           "status": "available",
           "reportedQuantity": 2.0
-        },
-        {
-          "id": "PB25",
-          "inventoryId": "PB25",
-          "name": "Deptford Center",
-          "state": "NJ",
-          "city": "Deptford",
-          "postal": "08096",
-          "status": "available",
-          "reportedQuantity": 1.0
         }
       ]
     },
@@ -449,16 +409,6 @@
       "zip": "08401",
       "status": "checked",
       "stores": [
-        {
-          "id": "PB25",
-          "inventoryId": "PB25",
-          "name": "Deptford Center",
-          "state": "NJ",
-          "city": "Deptford",
-          "postal": "08096",
-          "status": "available",
-          "reportedQuantity": 1.0
-        },
         {
           "id": "PB02",
           "inventoryId": "PB02",
@@ -481,7 +431,7 @@
       "city": "Jersey City",
       "postal": "07310",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "EM58",
@@ -524,16 +474,6 @@
       "reportedQuantity": 1.0
     },
     {
-      "id": "EMF8",
-      "inventoryId": "EMF8",
-      "name": "Deer Park",
-      "state": "NY",
-      "city": "North Babylon",
-      "postal": "11703",
-      "status": "available",
-      "reportedQuantity": 1.0
-    },
-    {
       "id": "EM79",
       "inventoryId": "EM79",
       "name": "Clifton Rt 3 Plaza",
@@ -572,16 +512,6 @@
       "postal": "08002",
       "status": "available",
       "reportedQuantity": 2.0
-    },
-    {
-      "id": "PB25",
-      "inventoryId": "PB25",
-      "name": "Deptford Center",
-      "state": "NJ",
-      "city": "Deptford",
-      "postal": "08096",
-      "status": "available",
-      "reportedQuantity": 1.0
     }
   ],
   "product": "sku57765v2",
