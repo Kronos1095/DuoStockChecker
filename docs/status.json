@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:30:30.490416+00:00",
+  "updated": "2026-12-20T20:39:42.413395+00:00",
   "product": "MK1E4LL/A",
   "health": "ok",
   "message": "Apple regional pickup searches",
@@ -18,7 +18,7 @@
     {
       "id": "R104",
       "name": "Bridgewater",
-      "status": "available",
+      "status": "unavailable",
       "storeNumber": "R104",
       "state": "NJ"
     },
@@ -255,6 +255,6 @@
     }
   ],
   "retailer": "Apple",
-  "lastSuccess": "2026-12-20T17:30:30.490416+00:00",
+  "lastSuccess": "2026-12-20T20:39:42.413395+00:00",
   "notifications": "not configured"
 }

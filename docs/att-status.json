@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:30:30.960252+00:00",
+  "updated": "2026-12-20T20:39:42.854063+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -46,7 +46,7 @@
           "city": "Linden",
           "postal": "07036",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM86",
@@ -254,7 +254,7 @@
           "city": "Linden",
           "postal": "07036",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM58",
@@ -332,7 +332,7 @@
           "city": "Linden",
           "postal": "07036",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM58",
@@ -358,7 +358,7 @@
           "city": "Linden",
           "postal": "07036",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         },
         {
           "id": "EM58",
@@ -384,7 +384,7 @@
           "city": "Linden",
           "postal": "07036",
           "status": "available",
-          "reportedQuantity": 2.0
+          "reportedQuantity": 1.0
         }
       ]
     },
@@ -501,7 +501,7 @@
       "city": "Linden",
       "postal": "07036",
       "status": "available",
-      "reportedQuantity": 2.0
+      "reportedQuantity": 1.0
     },
     {
       "id": "LQN9",
