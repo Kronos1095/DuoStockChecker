@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:42:39.949533+00:00",
+  "updated": "2026-12-20T17:30:30.960252+00:00",
   "retailer": "AT&T",
   "sku": "sku57765v2",
   "billCode": "6050G",
@@ -220,7 +220,7 @@
           "city": "Kingston",
           "postal": "12401",
           "status": "available",
-          "reportedQuantity": 4.0
+          "reportedQuantity": 3.0
         }
       ]
     },
@@ -561,7 +561,7 @@
       "city": "Kingston",
       "postal": "12401",
       "status": "available",
-      "reportedQuantity": 4.0
+      "reportedQuantity": 3.0
     },
     {
       "id": "PB02",
